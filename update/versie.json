@@ -1,6 +1,20 @@
 {
-  "versie": 1798501748,
+  "versie": 1798539262,
   "python": "3.13",
-  "zip": "app-1798501748.zip",
-  "sha256": "53f1e56a778c5754a98a15020a3e6fc9b91ead7ebe8fa63f3485fce8300f3709"
+  "zip": "app-1798539262.zip",
+  "sha256": "637a15bb39fb838cb6772c7643ccc8d5849b8e960fc5d970b5e5735c6834f764",
+  "nieuws": [
+    {
+      "nr": 1,
+      "datum": "2026-12-29",
+      "punten": [
+        "Een wedstrijd begint met de opkomst van de teams, met hun walk-on song. Daarna beslist een muntje wie begint.",
+        "Teams stellen met hun telefoon zelf hun naam, foto en walk-on song in. Laat ze de QR-code onder de teams scannen.",
+        "De regie opent vanzelf naast je toernooi en je wedstrijd. Je ziet daar hetzelfde beeld als op de tv.",
+        "Op de tv vullen de camera's het hele scherm. Zoomen doe je op de laptop door op een camera te scrollen.",
+        "De muziek staat in drie delen: bij winst, walk-on songs en overige muziek, met een dartplaylist.",
+        "Bij het bijwerken zie je voortaan dit overzicht."
+      ]
+    }
+  ]
 }
