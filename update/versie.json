@@ -1,9 +1,16 @@
 {
-  "versie": 1798542184,
+  "versie": 1798542942,
   "python": "3.13",
-  "zip": "app-1798542184.zip",
-  "sha256": "7710c411abef348a8ebdb9be421287c1622e29b56b6d8d0a4bb75964f23d1c93",
+  "zip": "app-1798542942.zip",
+  "sha256": "0423ccb042732b1c90aa232ec7b9cad0a8a433d9bed6e3507d8bbf07e9aef634",
   "nieuws": [
+    {
+      "nr": 4,
+      "datum": "2026-12-29",
+      "punten": [
+        "Bij winst speelt nu de snellere versie van Chase the Sun, van Koven. Het origineel kun je bij Winst nog kiezen."
+      ]
+    },
     {
       "nr": 3,
       "datum": "2026-12-29",
