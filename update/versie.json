@@ -1,9 +1,18 @@
 {
-  "versie": 1798543856,
+  "versie": 1798547404,
   "python": "3.13",
-  "zip": "app-1798543856.zip",
-  "sha256": "3bb8df63b40429efbf0276c0dbfec9ac4d306796d2a925da6f1a5776ab81bf29",
+  "zip": "app-1798547404.zip",
+  "sha256": "0a9d435d5b466c89c1b6a158631e366a70d44842f761c64fdce81233b0614831",
   "nieuws": [
+    {
+      "nr": 6,
+      "datum": "2026-12-29",
+      "punten": [
+        "Blader in Spotify vanuit het paneel: klik door naar artiesten, albums en afspeellijsten.",
+        "Maak zelf een wachtrij en zet nummers eerder of haal ze eruit.",
+        "Start een radio op basis van een nummer of artiest. Afspeellijsten kun je ook door elkaar spelen."
+      ]
+    },
     {
       "nr": 5,
       "datum": "2026-12-29",
