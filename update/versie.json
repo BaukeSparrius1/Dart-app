@@ -1,9 +1,17 @@
 {
-  "versie": 1798552799,
+  "versie": 1798559845,
   "python": "3.13",
-  "zip": "app-1798552799.zip",
-  "sha256": "e45a8b64358b7a2f5d0875323bacfcad0a42837dc18d95b79934f62abab32ae6",
+  "zip": "app-1798559845.zip",
+  "sha256": "382a5ed513286035795940b10950d2b747d01a5dd0f6c1f8ada2f885e9b76369",
   "nieuws": [
+    {
+      "nr": 8,
+      "datum": "2026-12-29",
+      "punten": [
+        "Spreek zelf een score in voor de omroeper, bijvoorbeeld 23. Je vindt het in het regiepaneel bij Instellingen, onder Omroeper.",
+        "De score 23 klinkt voortaan anders: die is zelf ingesproken."
+      ]
+    },
     {
       "nr": 7,
       "datum": "2026-12-29",
