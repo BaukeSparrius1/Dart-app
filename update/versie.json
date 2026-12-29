@@ -1,9 +1,16 @@
 {
-  "versie": 1798541502,
+  "versie": 1798542184,
   "python": "3.13",
-  "zip": "app-1798541502.zip",
-  "sha256": "1721f87d419a2c398ec1aea6b2b50908c5cf6c207bdf386f86080d8190239c79",
+  "zip": "app-1798542184.zip",
+  "sha256": "7710c411abef348a8ebdb9be421287c1622e29b56b6d8d0a4bb75964f23d1c93",
   "nieuws": [
+    {
+      "nr": 3,
+      "datum": "2026-12-29",
+      "punten": [
+        "Reageert de Spotify-app niet, dan maakt de regie hem wakker en probeert het opnieuw. Lukt het dan nog niet, dan zie je wat je kunt doen."
+      ]
+    },
     {
       "nr": 2,
       "datum": "2026-12-29",
