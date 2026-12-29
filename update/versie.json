@@ -1,9 +1,18 @@
 {
-  "versie": 1798539262,
+  "versie": 1798541502,
   "python": "3.13",
-  "zip": "app-1798539262.zip",
-  "sha256": "637a15bb39fb838cb6772c7643ccc8d5849b8e960fc5d970b5e5735c6834f764",
+  "zip": "app-1798541502.zip",
+  "sha256": "1721f87d419a2c398ec1aea6b2b50908c5cf6c207bdf386f86080d8190239c79",
   "nieuws": [
+    {
+      "nr": 2,
+      "datum": "2026-12-29",
+      "punten": [
+        "Het regiepaneel is groter en heeft tabbladen voor muziek, winst, walk-on, beeld en instellingen. De tv en het volume staan altijd in beeld.",
+        "Chase the Sun en andere nummers van SoundCloud en Spotify starten weer. Lukt het niet, dan zie je waarom.",
+        "Zoek in het paneel zelf in Spotify, zet nummers in de rij en start je eigen afspeellijsten met één klik."
+      ]
+    },
     {
       "nr": 1,
       "datum": "2026-12-29",
