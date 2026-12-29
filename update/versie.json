@@ -1,9 +1,18 @@
 {
-  "versie": 1798547404,
+  "versie": 1798552799,
   "python": "3.13",
-  "zip": "app-1798547404.zip",
-  "sha256": "0a9d435d5b466c89c1b6a158631e366a70d44842f761c64fdce81233b0614831",
+  "zip": "app-1798552799.zip",
+  "sha256": "e45a8b64358b7a2f5d0875323bacfcad0a42837dc18d95b79934f62abab32ae6",
   "nieuws": [
+    {
+      "nr": 7,
+      "datum": "2026-12-29",
+      "punten": [
+        "Waar een walk-on song begint, sleep je nu in een balk waarin je ziet hoe hard de muziek is. Laat je los, dan hoor je het meteen. Het kan bij de teams, op je telefoon en in het regiepaneel.",
+        "In de lijst met nummers staan alleen nog een paar bekende dartnummers. Wat je zelf toevoegt gaat na een uur weg, tenzij het bij winst of een team hoort.",
+        "Bij Muziek haal je een nummer nu meteen weg met de knop Weg."
+      ]
+    },
     {
       "nr": 6,
       "datum": "2026-12-29",
