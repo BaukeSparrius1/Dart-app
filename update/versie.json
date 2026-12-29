@@ -1,9 +1,17 @@
 {
-  "versie": 1798559845,
+  "versie": 1798560117,
   "python": "3.13",
-  "zip": "app-1798559845.zip",
-  "sha256": "382a5ed513286035795940b10950d2b747d01a5dd0f6c1f8ada2f885e9b76369",
+  "zip": "app-1798560117.zip",
+  "sha256": "37888c955a47e0e520ae75990edb3c7f1e7b13c0c9516159901bfc81b0a608a8",
   "nieuws": [
+    {
+      "nr": 9,
+      "datum": "2026-12-29",
+      "punten": [
+        "Laat gasten muziek meekiezen: ze scannen een QR-code en zetten met hun telefoon nummers in de wachtrij. Je vindt het in het regiepaneel bij Muziek.",
+        "Start een Jam in de Spotify-app via de knop Jam in Spotify. Het paneel zet hem stil bij uitgooien, winst en walk-ons, en laat hem daarna verdergaan."
+      ]
+    },
     {
       "nr": 8,
       "datum": "2026-12-29",
