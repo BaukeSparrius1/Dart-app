@@ -1,9 +1,17 @@
 {
-  "versie": 1798560117,
+  "versie": 1798572774,
   "python": "3.13",
-  "zip": "app-1798560117.zip",
-  "sha256": "37888c955a47e0e520ae75990edb3c7f1e7b13c0c9516159901bfc81b0a608a8",
+  "zip": "app-1798572774.zip",
+  "sha256": "bcd1c3554903782246add897d301795aec5100e2796d90482220ffa53bca3ef3",
   "nieuws": [
+    {
+      "nr": 10,
+      "datum": "2026-12-29",
+      "punten": [
+        "De omroeper en de muziek hebben nu elk een eigen schuif, onderaan het regiepaneel. De omroeper kan veel harder en staat alvast wat harder.",
+        "Onder Meer volumes regel je winst en walk-on apart, en hoeveel muziek je hoort terwijl de omroeper roept."
+      ]
+    },
     {
       "nr": 9,
       "datum": "2026-12-29",
