@@ -1,9 +1,17 @@
 {
-  "versie": 1798542942,
+  "versie": 1798543856,
   "python": "3.13",
-  "zip": "app-1798542942.zip",
-  "sha256": "0423ccb042732b1c90aa232ec7b9cad0a8a433d9bed6e3507d8bbf07e9aef634",
+  "zip": "app-1798543856.zip",
+  "sha256": "3bb8df63b40429efbf0276c0dbfec9ac4d306796d2a925da6f1a5776ab81bf29",
   "nieuws": [
+    {
+      "nr": 5,
+      "datum": "2026-12-29",
+      "punten": [
+        "Tv laten staan doet nu wat er staat: de tv verandert niet, terwijl je op de laptop iets anders bekijkt. Eronder lees je wat er op de tv blijft staan.",
+        "Spotify speelt nu in het regiepaneel zelf, dus de Spotify-app hoeft niet meer open. Koppel daarvoor één keer opnieuw bij Instellingen, onder Spotify."
+      ]
+    },
     {
       "nr": 4,
       "datum": "2026-12-29",
